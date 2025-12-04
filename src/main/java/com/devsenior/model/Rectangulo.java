@@ -2,10 +2,14 @@ package com.devsenior.model;
 
 public class Rectangulo extends Figura{
     private String color;
+    private double largo;
+    private double ancho;
 
-    public Rectangulo(String name, int area, String color) {
-        super(name, area);
+    public Rectangulo(String name, String color, double largo, double ancho) {
+        super(name);
         this.color = color;
+        this.largo = largo;
+        this.ancho = ancho;
     }
 
     public String getColor() {
@@ -16,9 +20,25 @@ public class Rectangulo extends Figura{
         this.color = color;
     }
 
+    public double getLargo() {
+        return largo;
+    }
+
+    public void setLargo(double largo) {
+        this.largo = largo;
+    }
+
+    public double getAncho() {
+        return ancho;
+    }
+
+    public void setAncho(double ancho) {
+        this.ancho = ancho;
+    }
+
     @Override
-    public double calculoDeArea(double a, double b){
-        double area = a*b;
-        return area;
+    public void calculoDeArea(){
+        double area = largo * ancho;
+        System.out.println("El area del rectangulo es: " +area);
     }
 }

@@ -2,10 +2,14 @@ package com.devsenior.model;
 
 public class Circulo extends Figura{
     private String color;
+    private double radio;
 
-    public Circulo(String name, int area, String color) {
-        super(name, area);
+    
+    public Circulo(String name, String color, double radio) {
+        super(name);
         this.color = color;
+        this.radio = radio;
+
     }
 
     public String getColor() {
@@ -15,11 +19,19 @@ public class Circulo extends Figura{
     public void setColor(String color) {
         this.color = color;
     }
-    
+
+    public double getRadio() {
+        return radio;
+    }
+
+    public void setRdio(double radio) {
+        this.radio = radio;
+    }
+
     @Override
-    public double calculoDeArea(double radio, double b){
+    public void calculoDeArea(){
         double area = Math.PI * Math.pow(radio, 2);
-        return area;
+        System.out.println("El area del circulo es: " +area);
     }
 
 }
