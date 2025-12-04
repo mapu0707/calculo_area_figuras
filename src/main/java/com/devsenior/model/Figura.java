@@ -19,6 +19,8 @@ public class Figura {
         this.name = name;
     }
 
+    
+
 
     
 }

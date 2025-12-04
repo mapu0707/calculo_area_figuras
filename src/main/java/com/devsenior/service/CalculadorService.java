@@ -10,6 +10,8 @@ public class CalculadorService {
         Circulo fig2 = new Circulo("Circulo", "Verde", 3);
 
         fig1.calculoDeArea();
-        fig2.calculoDeArea();    
+        fig2.calculoDeArea();   
+        fig1.mostrarDatos();
+        fig2.mostrarDatos(); 
     }
 }

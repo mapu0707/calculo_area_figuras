@@ -4,6 +4,7 @@ public class Rectangulo extends Figura{
     private String color;
     private double largo;
     private double ancho;
+    private double area;
 
     public Rectangulo(String name, String color, double largo, double ancho) {
         super(name);
@@ -38,7 +39,10 @@ public class Rectangulo extends Figura{
 
     @Override
     public void calculoDeArea(){
-        double area = largo * ancho;
+        area = largo * ancho;
         System.out.println("El area del rectangulo es: " +area);
+    }
+    public void mostrarDatos(){
+        System.out.println(getName()+ " | el area es:" + area + " Color: " +color);
     }
 }

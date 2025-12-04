@@ -3,6 +3,7 @@ package com.devsenior.model;
 public class Circulo extends Figura{
     private String color;
     private double radio;
+    private double area;
 
     
     public Circulo(String name, String color, double radio) {
@@ -30,8 +31,11 @@ public class Circulo extends Figura{
 
     @Override
     public void calculoDeArea(){
-        double area = Math.PI * Math.pow(radio, 2);
+        area = Math.PI * Math.pow(radio, 2);
         System.out.println("El area del circulo es: " +area);
+    }
+    public void mostrarDatos(){
+        System.out.println(getName()+ " |el area es:" + area + " Color: " +color);
     }
 
 }
